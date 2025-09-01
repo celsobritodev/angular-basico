@@ -65,5 +65,47 @@ export class Componente11 {
 
    }
 
+   // função de alteração
+   alterar() {
+
+    // alterar vetor
+    this.vetor[this.indice] = this.formulario.value as Pessoa;
+
+    // Limpar os inputs
+    this.formulario.reset();
+
+    // Visibilidade dos botões
+    this.btnCadastrar = true;
+
+   }
+
+   // funçao de remoção
+   remover() {
+
+    // removendo pessoa do vetor
+    this.vetor.splice(this.indice,1);
+
+    // limpeza dos inputs
+    this.formulario.reset();
+
+    // visibilidade dos botoes
+    this.btnCadastrar = true;
+
+   }
+
+
+   // funçao de cancelamento
+   cancelar() {
+
+    // limpeza dos inputs
+    this.formulario.reset();
+
+    // visibilidade dos botoes
+    this.btnCadastrar = true;
+
+
+   }
+
+
 
 }
